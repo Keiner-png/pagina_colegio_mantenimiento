@@ -1,0 +1,158 @@
+/* Estilos en general */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Estilos solo para el encabezado */
+header {
+  background-color: #1e88e5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+/* Estilos para el escudo */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+/* Estilos para el menú de navegación*/
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+/*Estilos para los enlaces del menú de navegación*/
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+}
+
+/* Estilos para cada una de las secciones */
+.section {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  color: #1e88e5;
+  margin-bottom: 20px;
+}
+
+/* Estilos para las galerías */
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.galeria img {
+  width: 250px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Estilos para los cursos */
+.grid-cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: rgba(225, 218, 218, 0.436);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: #1e88e5;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.card:hover {
+  background-color: #e3f2fd;
+}
+
+/* Estilos para la sección de docentes */
+.materia {
+  background-color: rgba(225, 218, 218, 0.436);;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Estilos para el apartado del formulario*/
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  text-align: left;
+}
+
+form input, form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+form button {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #1565c0;
+}
+
+/* Estilos para la lista de los estudiantes */
+.lista-estudiantes {
+  list-style-type: square;
+  text-align: left;
+  max-width: 400px;
+  margin: 0 auto;
+  padding-left: 20px;
+}
+.lista-estudiantes li {
+  margin-bottom: 8px;
+}
+
+/* Estilos pra el footer o pie de página */
+footer {
+  background-color: #1e88e5;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
