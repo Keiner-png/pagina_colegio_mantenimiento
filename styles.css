@@ -156,3 +156,22 @@ footer {
   font-size: 0.9em;
 }
 
+/* Estilos internos para la tabla de promedios en las subpaginas de los grupos*/
+table {
+  width: 50%;
+  margin: 40px auto;
+  border-collapse: collapse; /* Une los bordes */
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+tb, td {
+  border: 1px solid #000; /* Borde negro alrededor de cada celda */
+  padding: 10px;
+}
+
+th {
+  background-color: #e6f0ff;
+  font-weight: bold;
+}
+
